@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Leandro's personal web development portfolio.">
+    <title>Leandro | Frontend Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">TAVARES<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Activate light mode">
+            ☀ Light
+             </button>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content reveal">
+                <p class="intro">HELLO, I'M LEANDRO</p>
+
+                <h1>
+                    Building modern<br>
+                    <span>digital experiences.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Computer Science student passionate about web development.
+                    I create clean, responsive and user-friendly websites.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="button primary">View my work</a>
+                    <a href="#contact" class="button secondary">Contact me</a>
+                </div>
+
+                <p class="availability">
+                    <span class="status-dot"></span>
+                    Open to learning and new opportunities
+                </p>
+            </div>
+
+            <div class="hero-card reveal">
+                <div class="card-glow"></div>
+                <p class="card-label">MY FOCUS</p>
+                <h2>Frontend<br>Development</h2>
+                <div class="card-line"></div>
+                <p>HTML · CSS · JavaScript</p>
+                <span class="card-number">01 / 03</span>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="section-heading reveal">
+                <p class="intro">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-content reveal">
+                <p>
+                    I'm a Computer Science student interested in building
+                    websites and digital experiences. I enjoy learning new
+                    technologies and turning ideas into practical projects.
+                </p>
+                <p>
+                    I'm currently developing my frontend skills through
+                    personal projects and continuous practice. My goal is
+                    to grow as a developer and gain professional experience.
+                </p>
+            </div>
+        </section>
+
+        <section class="section skills" id="skills">
+            <div class="section-heading reveal">
+                <p class="intro">WHAT I'M LEARNING</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card reveal">
+                    <span class="skill-number">01</span>
+                    <h3>HTML5</h3>
+                    <p>Building structured and accessible web pages.</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-number">02</span>
+                    <h3>CSS3</h3>
+                    <p>Creating responsive layouts and modern designs.</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-number">03</span>
+                    <h3>JavaScript</h3>
+                    <p>Adding interactions and dynamic behavior to websites.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <div class="section-heading reveal">
+                <p class="intro">MY RECENT WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <article class="project-card reveal">
+                <div class="project-info">
+                    <p class="project-type">01 / FRONTEND PROJECT</p>
+                    <h3>NOVA Digital</h3>
+                    <p>
+                        A modern and responsive landing page for a fictional
+                        digital agency, featuring services, animations
+                        and mobile navigation.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a
+                        href="https://tavaressb.github.io/nova-digital-landing-page/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        View live project ↗
+                    </a>
+                </div>
+                <div class="project-visual">
+                    <span>NOVA<span class="nova-dot">.</span></span>
+                    <p>CREATIVE DIGITAL EXPERIENCES</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="contact-box reveal">
+                <p class="intro">LET'S CONNECT</p>
+                <h2>Have an idea?<br><span>Let's talk.</span></h2>
+                <p>
+                    I'm always interested in learning, connecting
+                    and exploring new opportunities.
+                </p>
+
+                <a href="mailto:tavaressb.dev@gmail.com" class="button primary">
+                    Send me an email
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo">LEANDRO<span>.</span></a>
+        <p>© 2026 Leandro. Personal portfolio project.</p>
+        <a href="https://github.com/Tavaressb" target="_blank"
+           rel="noopener noreferrer">GitHub ↗</a>
+    </footer>
+
+</body>
+</html>
