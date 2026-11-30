@@ -525,7 +525,7 @@ html[data-theme="dark"] .project-tags span {
 }
 
 html[data-theme="dark"] .project-visual {
-    background: radial-gradient(circle at 70% 30%, #A44E27, #17243A 70%);
+    background: radial-gradient(circle at 70% 30%, #49337E, #17243A 70%);
 }
 
 /* LIGHT THEME DETAILS */
@@ -569,11 +569,11 @@ html[data-theme="light"] .project-tags span {
 }
 
 html[data-theme="light"] .project-visual {
-    background: radial-gradient(circle at 70% 30%, #F4B17F, #E8E2D8 70%);
+    background: radial-gradient(circle at 70% 30%, #8056CC, #29203D 70%);
 }
 
 html[data-theme="light"] .project-visual p {
-    color: #6F442D;
+    color: #E2D5FF;
 }
 
 html[data-theme="light"] .contact-box {
